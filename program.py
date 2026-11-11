@@ -1,4 +1,5 @@
 import pathlib
+file_path = pathlib.Path("data.txt")
 class Practice:
     def __init__(self, subject, times_practiced):
         self.subject = subject
@@ -16,4 +17,14 @@ def read_times(file_path):
             subject = words [0]
             hardness_of_work = words[1]
             times_practiced = words[2]
-        
+            practices_list.append(subject,hardness_of_work,times_practiced)
+    return practices_list
+
+
+
+def make_report(practices_list):
+    if not practices_list:
+        print('sul on väärä data')
+
+    if practices_list:
+        print (f'you have done {Practice}')    
