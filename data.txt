@@ -1,6 +1,22 @@
 Week 1
-Prompt engineering (hard) 5
-Hustling (hard) 6
-Finessing (chill) 4
-Risktaking (chill) 9
-
+Guitar hard 5
+Running chill 3
+Piano hard 4
+Swimming chill 2
+Chess hard 6
+Drawing chill 3
+Week 2
+Guitar hard 4
+Running chill 4
+Piano hard 3
+Swimming chill 3
+Chess hard 5
+Cooking chill 2
+Week 3
+Guitar hard 6
+Running chill 2
+Piano hard 5
+Chess hard 4
+Drawing chill 4
+Cooking chill 3
+Spanish hard 5
